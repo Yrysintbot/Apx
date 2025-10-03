@@ -3,5 +3,8 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/v1/', include('note.urls'))  # замените 'task' на 'note'
+    path('api/v1/', include('note.urls')),
+    path('api/v1/', include('contact.urls')),
+    path('api/v1/', include('videos.urls')),
+    path('api/v1/', include('news.urls')),  # ← добавляем news
 ]
